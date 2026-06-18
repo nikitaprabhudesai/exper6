@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="pgm4.pgm4_java.AppTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-06-17T11:32:07.453Z" hostname="DESKTOP-UNQORTC" time="0.01">
+  <properties/>
+  <testcase name="testApp" classname="pgm4.pgm4_java.AppTest" time="0.002"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
